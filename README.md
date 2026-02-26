@@ -48,6 +48,12 @@ El laboratorio incluye pruebas para:
 
 ---
 
+## Evidencia Pipeline CI/CD
+
+<img width="1868" height="625" alt="image" src="https://github.com/user-attachments/assets/3c31806b-71b6-4d7f-9bc0-bd63c584485d" />
+
+---
+
 ## 🛠️ Tecnologías Utilizadas
 
 - Java 17  
