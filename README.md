@@ -44,6 +44,7 @@ El laboratorio incluye pruebas para:
 
 ## Evidencia de las pruebas
   
+<img width="1562" height="336" alt="big_data_lab2" src="https://github.com/user-attachments/assets/f7144661-5a25-43ca-962e-a854844620fa" />
 
 ---
 
